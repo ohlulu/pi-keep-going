@@ -282,10 +282,10 @@ export default function (pi: ExtensionAPI): void {
       return;
     }
 
-    // Passive channels can come up empty: provider SDKs throw on 429 before
-    // pi-ai's onResponse runs, so `after_provider_response` never fires with
-    // 429 headers (cached429 stays null), and e.g. Anthropic's rate_limit_error
-    // body carries no reset time. Fall back to the provider usage API; when
+    // Passive channels can come up empty: before Pi 1.6.1, and still on the
+    // Codex WebSocket transport, no HTTP 429 reaches `after_provider_response`
+    // (cached429 stays null), and e.g. Anthropic's rate_limit_error body
+    // carries no reset time. Fall back to the provider usage API; when
     // that fails too, the policy schedules a backoff retry instead.
     let reset = detection.reset;
     let resetSource: ResetSource | undefined = reset?.source;
