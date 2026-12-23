@@ -2,6 +2,21 @@
 
 [English](../README.md) · **繁體中文** · [日本語](ja.md) · [Français](fr.md) · [Español](es.md)
 
+> [!IMPORTANT]
+> **pi-keep-going 已退役，請改用 [pi-seat](https://github.com/ohlulu/pi-seat)。**
+> 它一樣會在用量上限解除後自動繼續，也有倒數，還能換到另一個還有額度的帳號。
+>
+> ```bash
+> pi install npm:pi-seat
+> pi remove npm:pi-keep-going
+> ```
+>
+> - **`/kg` 沒有替代品。** pi-seat 只在撞到用量上限後自動繼續，不能自行排程訊息。
+> - **每週上限的問題只在 pi-seat 修好。** 這個 extension 可能在每週上限還沒解除時，
+>   就在 5 小時的重置時間繼續。
+> - **設定不會沿用。** pi-seat 讀的是 `seat-settings.json`，不是 `keep-going.json`，
+>   也不會接手這個 extension 留下的倒數。
+
 一個 [Pi](https://pi.dev) extension：在 provider 觸發 usage limit 後自動接手續跑，
 也能在你需要時排程一次性的後續訊息。
 

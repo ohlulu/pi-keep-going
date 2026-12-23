@@ -2,6 +2,23 @@
 
 **English** · [繁體中文](README/zh-TW.md) · [日本語](README/ja.md) · [Français](README/fr.md) · [Español](README/es.md)
 
+> [!IMPORTANT]
+> **pi-keep-going is retired. Use [pi-seat](https://github.com/ohlulu/pi-seat) instead.**
+> It resumes after usage limits the same way, countdown included, and can also
+> switch to another account that still has room.
+>
+> ```bash
+> pi install npm:pi-seat
+> pi remove npm:pi-keep-going
+> ```
+>
+> - **`/kg` has no replacement.** pi-seat only resumes after usage limits; it
+>   does not schedule messages of your own.
+> - **Weekly limits are fixed only there.** This extension can resume at the
+>   5-hour reset while the weekly limit is still blocking.
+> - **Settings do not carry over.** pi-seat reads `seat-settings.json`, not
+>   `keep-going.json`, and ignores countdowns this extension left pending.
+
 A [Pi](https://pi.dev) extension that keeps a run alive across provider usage
 limits, and schedules one-shot follow-up messages when you ask for them.
 

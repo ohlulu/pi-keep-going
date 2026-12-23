@@ -2,6 +2,24 @@
 
 [English](../README.md) · [繁體中文](zh-TW.md) · [日本語](ja.md) · [Français](fr.md) · **Español**
 
+> [!IMPORTANT]
+> **pi-keep-going ya no se mantiene. Usa [pi-seat](https://github.com/ohlulu/pi-seat).**
+> Reanuda igual tras un límite de uso, con cuenta atrás incluida, y además puede
+> cambiar a otra cuenta que aún tenga margen.
+>
+> ```bash
+> pi install npm:pi-seat
+> pi remove npm:pi-keep-going
+> ```
+>
+> - **`/kg` no tiene sustituto.** pi-seat solo reanuda tras un límite de uso; no
+>   programa mensajes tuyos.
+> - **El fallo con los límites semanales solo está corregido allí.** Esta
+>   extensión puede reanudar en el reinicio de las 5 horas cuando el límite
+>   semanal todavía bloquea.
+> - **La configuración no se conserva.** pi-seat lee `seat-settings.json`, no
+>   `keep-going.json`, e ignora las cuentas atrás que dejó esta extensión.
+
 Una extensión de [Pi](https://pi.dev) que mantiene viva una ejecución a pesar de
 los límites de uso del proveedor, y que programa mensajes de seguimiento
 puntuales cuando se lo pides.

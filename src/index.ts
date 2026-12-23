@@ -52,6 +52,10 @@ import { defaultLeaseIO, leasePath, refreshLease, type LeaseRole } from "./lease
 
 const WIDGET_ID = "keep-going";
 
+const RETIRED_NOTICE =
+  "pi-keep-going is retired; pi-seat now resumes after usage limits. " +
+  "To move: pi install npm:pi-seat, then pi remove npm:pi-keep-going";
+
 /**
  * Companion frame interval. Deliberately slower than a spinner: the animation is
  * blinks and ear twitches, which read fine this slow, and the widget can be on
@@ -214,7 +218,10 @@ export default function (pi: ExtensionAPI): void {
     refreshWidget();
   }
 
-  pi.on("session_start", (_event, sessionCtx) => setup(sessionCtx));
+  pi.on("session_start", (event, sessionCtx) => {
+    setup(sessionCtx);
+    if (event.reason === "startup" && sessionCtx.hasUI) sessionCtx.ui.notify(RETIRED_NOTICE, "warning");
+  });
   pi.on("session_tree", (_event, sessionCtx) => setup(sessionCtx));
   pi.on("session_shutdown", () => {
     scheduler?.stop();

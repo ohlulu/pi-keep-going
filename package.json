@@ -1,7 +1,7 @@
 {
   "name": "pi-keep-going",
   "version": "1.2.0",
-  "description": "Pi extension: one-shot /kg scheduling and usage-limit auto-resume for Anthropic, Codex, and Gemini.",
+  "description": "Retired, use pi-seat. Pi extension: one-shot /kg scheduling and usage-limit auto-resume for Anthropic, Codex, and Gemini.",
   "type": "module",
   "license": "MIT",
   "author": "ohlulu",

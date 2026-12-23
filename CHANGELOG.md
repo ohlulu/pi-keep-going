@@ -5,6 +5,23 @@ All notable changes to this project are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Deprecated
+
+- pi-keep-going is retired in favor of [pi-seat](https://github.com/ohlulu/pi-seat),
+  which resumes after usage limits and can switch accounts. Move with
+  `pi install npm:pi-seat`, then `pi remove npm:pi-keep-going`. This is the last
+  release; everything here keeps working as before.
+- `/kg` scheduling has no replacement in pi-seat. `keep-going.json` and pending
+  countdowns are not carried over.
+- Known issue, fixed only in pi-seat: when a weekly limit is spent, auto-resume
+  can fire at the 5-hour reset instead of the weekly one.
+
+### Added
+
+- A notice when Pi starts that names pi-seat and the commands to move to it.
+
 ## [1.2.0] — 2026-11-17
 
 ### Fixed

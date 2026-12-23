@@ -2,6 +2,23 @@
 
 [English](../README.md) · [繁體中文](zh-TW.md) · **日本語** · [Français](fr.md) · [Español](es.md)
 
+> [!IMPORTANT]
+> **pi-keep-going の提供は終了しました。[pi-seat](https://github.com/ohlulu/pi-seat) をお使いください。**
+> 使用量の上限が解除されると同じように自動で再開し、カウントダウンも表示します。
+> 余裕のある別のアカウントへ切り替えることもできます。
+>
+> ```bash
+> pi install npm:pi-seat
+> pi remove npm:pi-keep-going
+> ```
+>
+> - **`/kg` に代わる機能はありません。** pi-seat が行うのは上限後の自動再開だけで、
+>   自分でメッセージを予約することはできません。
+> - **週間上限の不具合は pi-seat でのみ修正されています。** この拡張機能は、
+>   週間上限がまだ有効なのに 5 時間のリセット時刻で再開することがあります。
+> - **設定は引き継がれません。** pi-seat は `keep-going.json` ではなく
+>   `seat-settings.json` を読み、この拡張機能が残したカウントダウンも無視します。
+
 プロバイダの利用上限（usage limit）をまたいで実行を継続させ、必要なときには
 単発のフォローアップメッセージも予約できる [Pi](https://pi.dev) 拡張機能です。
 
